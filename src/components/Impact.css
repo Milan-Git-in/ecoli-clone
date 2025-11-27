@@ -1,0 +1,83 @@
+.impact {
+  padding: 5rem 0;
+  background: #333;
+  color: white;
+}
+
+.impact h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 3rem;
+  color: white;
+}
+
+.impact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.impact-card {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 2rem;
+  border-radius: 10px;
+  text-align: center;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  transition: transform 0.3s ease;
+}
+
+.impact-card:hover {
+  transform: translateY(-5px);
+}
+
+.impact-amount {
+  font-size: 3rem;
+  font-weight: bold;
+  color: #ffa500;
+  margin-bottom: 1rem;
+}
+
+.impact-description {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 1rem;
+  color: #ccc;
+}
+
+.impact-company {
+  font-size: 0.9rem;
+  color: #999;
+  font-style: italic;
+}
+
+.impact-report {
+  text-align: center;
+  padding: 2rem;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.impact-report h3 {
+  font-size: 1.5rem;
+  color: #ffa500;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .impact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .impact h2 {
+    font-size: 2rem;
+  }
+
+  .impact-amount {
+    font-size: 2.5rem;
+  }
+}
+

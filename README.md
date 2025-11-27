@@ -1,70 +1,142 @@
-# Getting Started with Create React App
+# E-Coli Waste Management Website Clone
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A React-based clone of the E-Coli Waste Management website (https://ecoliwaste.com) with modern UI/UX and form functionality.
 
-## Available Scripts
+## Features
 
-In the project directory, you can run:
+- **Responsive Design**: Mobile-first approach with responsive layouts
+- **Interactive Navigation**: Dropdown menus and smooth scrolling
+- **Hero Slider**: Auto-rotating banner with call-to-action buttons
+- **Services Section**: Information about waste management services
+- **Impact Statistics**: Daily impact metrics display
+- **Events Gallery**: Latest company events
+- **Client Showcase**: Client logos grid
+- **Contact Forms**: Modal forms for contact and pickup requests
+- **API Integration**: Forms send data to hosted backend API
 
-### `npm start`
+## Form Features
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+### Contact Form
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+- Name, Email, Phone, Subject, Message fields
+- Form validation and error handling
+- Success/error status messages
+- Data sent to: `http://127.0.0.1:8000/api/contact`
 
-### `npm test`
+### E-Waste Pickup Form
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- Name, Email, Mobile Number fields
+- Type selection (Household/Corporate)
+- Organization Name (for Corporate)
+- Location and E-Waste Type selection
+- Remarks field
+- Data sent to: `http://127.0.0.1:8000/api/pickup`
 
-### `npm run build`
+## Technologies Used
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+- **React 18**: Frontend framework
+- **CSS3**: Styling with modern features
+- **JavaScript ES6+**: Modern JavaScript features
+- **Fetch API**: HTTP requests to backend
+- **Responsive Design**: Mobile-first approach
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## Installation
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+1. Clone the repository:
 
-### `npm run eject`
+```bash
+git clone <repository-url>
+cd ecoli-clone
+```
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+2. Install dependencies:
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+```bash
+npm install
+```
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+3. Start the development server:
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+```bash
+npm start
+```
 
-## Learn More
+4. Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## Project Structure
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+```
+src/
+├── components/
+│   ├── Header.js          # Navigation with dropdown
+│   ├── Header.css
+│   ├── Hero.js            # Hero slider section
+│   ├── Hero.css
+│   ├── Services.js        # Services and facts
+│   ├── Services.css
+│   ├── Impact.js          # Impact statistics
+│   ├── Impact.css
+│   ├── Events.js          # Events gallery
+│   ├── Events.css
+│   ├── Clients.js         # Client logos
+│   ├── Clients.css
+│   ├── Footer.js          # Footer with contact info
+│   ├── Footer.css
+│   ├── ContactForm.js     # Contact form modal
+│   ├── ContactForm.css
+│   ├── PickupForm.js      # Pickup form modal
+│   └── PickupForm.css
+├── App.js                 # Main app component
+├── App.css                # Global styles
+├── index.js               # Entry point
+└── index.css              # Base styles
+```
 
-### Code Splitting
+## API Endpoints
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+The website integrates with a hosted backend API:
 
-### Analyzing the Bundle Size
+- **Contact Form**: `POST http://127.0.0.1:8000/api/contact`
+- **Pickup Form**: `POST http://127.0.0.1:8000/api/pickup`
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+Both endpoints expect JSON data and return success/error responses.
 
-### Making a Progressive Web App
+## Styling
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+- **Color Scheme**: Orange (#ffa500) primary, dark backgrounds
+- **Typography**: System fonts with good readability
+- **Animations**: Smooth transitions and hover effects
+- **Layout**: CSS Grid and Flexbox for responsive design
 
-### Advanced Configuration
+## Browser Support
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+- Chrome (latest)
+- Firefox (latest)
+- Safari (latest)
+- Edge (latest)
 
-### Deployment
+## Deployment
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+To build for production:
 
-### `npm run build` fails to minify
+```bash
+npm run build
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+The build folder contains the optimized production build.
+
+## Contributing
+
+1. Fork the repository
+2. Create a feature branch
+3. Make your changes
+4. Test thoroughly
+5. Submit a pull request
+
+## License
+
+This project is a clone for educational purposes. Original website belongs to E-Coli Waste Management Pvt. Ltd.
+
+## Contact
+
+For questions or issues, please open an issue in the repository.
